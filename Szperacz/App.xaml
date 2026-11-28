@@ -1,0 +1,69 @@
+<Application x:Class="OGŚ.App"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ StartupUri="MainWindow.xaml">
+ <Application.Resources>
+  <ResourceDictionary>
+   <ResourceDictionary.MergedDictionaries>
+    <ResourceDictionary Source="Localization/Strings.pl-PL.xaml"/>
+   </ResourceDictionary.MergedDictionaries>
+
+   <SolidColorBrush x:Key="Bg" Color="#101722"/>
+   <SolidColorBrush x:Key="Panel" Color="#182333"/>
+   <SolidColorBrush x:Key="Panel2" Color="#202E40"/>
+   <SolidColorBrush x:Key="Accent" Color="#54B6A7"/>
+   <SolidColorBrush x:Key="Text" Color="#EDF3F8"/>
+   <SolidColorBrush x:Key="Muted" Color="#9EADBD"/>
+   <SolidColorBrush x:Key="BorderCol" Color="#35475C"/>
+   <SolidColorBrush x:Key="InputBg" Color="#111B28"/>
+   <SolidColorBrush x:Key="GridBg" Color="#152131"/>
+   <SolidColorBrush x:Key="RowBg" Color="#182536"/>
+   <SolidColorBrush x:Key="AltRowBg" Color="#1C2B3D"/>
+   <SolidColorBrush x:Key="GridLine" Color="#2A3A4D"/>
+   <SolidColorBrush x:Key="HeaderBg" Color="#243448"/>
+   <SolidColorBrush x:Key="HeaderText" Color="#C5D2DF"/>
+   <SolidColorBrush x:Key="TreeBg" Color="#141E2B"/>
+
+   <Style TargetType="Button">
+    <Setter Property="Foreground" Value="{DynamicResource Text}"/>
+    <Setter Property="Background" Value="{DynamicResource Panel2}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderCol}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="Padding" Value="9,5"/>
+    <Setter Property="Margin" Value="2"/>
+    <Setter Property="FontSize" Value="12"/>
+    <Setter Property="Cursor" Value="Hand"/>
+   </Style>
+   <Style TargetType="TextBox">
+    <Setter Property="Foreground" Value="{DynamicResource Text}"/>
+    <Setter Property="Background" Value="{DynamicResource InputBg}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderCol}"/>
+    <Setter Property="Padding" Value="8,5"/>
+    <Setter Property="CaretBrush" Value="{DynamicResource Text}"/>
+   </Style>
+   <Style TargetType="DataGrid">
+    <Setter Property="Background" Value="{DynamicResource GridBg}"/>
+    <Setter Property="Foreground" Value="{DynamicResource Text}"/>
+    <Setter Property="RowBackground" Value="{DynamicResource RowBg}"/>
+    <Setter Property="AlternatingRowBackground" Value="{DynamicResource AltRowBg}"/>
+    <Setter Property="GridLinesVisibility" Value="Horizontal"/>
+    <Setter Property="HorizontalGridLinesBrush" Value="{DynamicResource GridLine}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderCol}"/>
+    <Setter Property="HeadersVisibility" Value="Column"/>
+    <Setter Property="CanUserAddRows" Value="False"/>
+    <Setter Property="IsReadOnly" Value="True"/>
+    <Setter Property="SelectionMode" Value="Extended"/>
+    <Setter Property="SelectionUnit" Value="FullRow"/>
+    <Setter Property="AutoGenerateColumns" Value="False"/>
+   </Style>
+   <Style TargetType="DataGridColumnHeader">
+    <Setter Property="Background" Value="{DynamicResource HeaderBg}"/>
+    <Setter Property="Foreground" Value="{DynamicResource HeaderText}"/>
+    <Setter Property="Padding" Value="8,6"/>
+    <Setter Property="BorderThickness" Value="0,0,0,1"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderCol}"/>
+   </Style>
+  </ResourceDictionary>
+ </Application.Resources>
+</Application>
